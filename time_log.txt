@@ -1,0 +1,13 @@
+CSE 111 Final Project Time Log
+Project Title: Personal Expense & Monthly Budget Analyzer
+Target Minimum: 12.0 Hours
+
+Date        | Start - End   | Hours | Task / Description
+--------------------------------------------------------------------------------
+2026-11-23  | 14:00 - 16:00 | 2.0   | Reviewed final project requirements, brainstormed project ideas, and planned functions.
+2026-11-24  | 10:00 - 12:30 | 2.5   | Completed proposal.txt, set up project folder, and wrote CSV save/load functions.
+2026-11-25  | 14:00 - 16:30 | 2.5   | Wrote calculation and validation functions (total spent, category totals, remaining budget).
+2026-11-26  | 14:00 - 16:30 | 2.5   | Wrote pytest unit tests in test_expense_tracker.py and built tkinter GUI layout.
+2026-11-27  | 11:20 - 14:20 | 3.0   | Connected GUI buttons to logic functions, tested full workflow, and finalized documentation.
+--------------------------------------------------------------------------------
+Total Hours Logged: 12.5

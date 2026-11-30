@@ -1,1 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-US">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | White Water Rafting Company</title>
+    <meta name="description" content="Contact White Water Rafting Company for general enquiries, reservation questions, or website suggestions.">
+    <meta name="author" content="Relebohile Bereng">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="White Water Rafting Logo">
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+      <section class="company-info">
+        <h1>White Water Rafting</h1>
+        <p>123 Main River Street<br>
+        Kolob, California<br>
+        +1 999 999 9999<br>
+        info@whitewater.com</p>
+      </section>
+
+      <div class="contact-grid">
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d449368.57102047175!2d28.041968631170548!3d-28.368161184822984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e92a7934d9f9d83%3A0xba57d50d3dd78d72!2sAsh%20River%20Outfall!5e0!3m2!1sen!2sls!4v1796048456529!5m2!1sen!2sls" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <form action="#" method="post" class="contact-form">
+          <div class="form-item">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+
+          <div class="form-item">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required>
+          </div>
+
+          <fieldset class="form-item radio-group">
+            <legend>Message Purpose</legend>
+            <label for="general">
+              <input type="radio" id="general" name="purpose" value="General Inquiry" checked> General Inquiry
+            </label>
+            <label for="reservation">
+              <input type="radio" id="reservation" name="purpose" value="Reservation Question"> Reservation Question
+            </label>
+            <label for="suggestion">
+              <input type="radio" id="suggestion" name="purpose" value="Website Suggestion"> Website Suggestion
+            </label>
+          </fieldset>
+
+          <div class="form-item">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+          </div>
+
+          <div class="form-item checkbox-item">
+            <label for="newsletter">
+              <input type="checkbox" id="newsletter" name="newsletter"> Please subscribe me to the monthly newsletter
+            </label>
+          </div>
+
+          <button type="submit">Get in Touch!</button>
+        </form>
+      </div>
+
+      <section class="employees">
+        <h2>We Are Here to Serve You</h2>
+        <div class="employee-profiles">
+          <figure>
+            <img src="images/employee1.jpg" alt="Employee 1">
+            <figcaption>Jane Doe – Lead River Guide</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/employee2.jpg" alt="Employee 2">
+            <figcaption>John Smith – Reservation Manager</figcaption>
+          </figure>
+
+          <figure>
+            <img src="images/employee3.jpg" alt="Employee 3">
+            <figcaption>Sarah Lee – Safety Coordinator</figcaption>
+          </figure>
+          
+        </div>
+      </section>
+    </main>
+
+    <footer>
+        <p>© 2026 White Water Rafting | Relebohile Bereng</p>
+
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+
+            <a href="https://twitter.com">
+                <img src="images/twitter.png" alt="Twitter">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
